@@ -287,3 +287,187 @@ Caused by: java.sql.SQLSyntaxErrorException: Unknown database 'springdb'
 
 2026-05-08T09:33:37.953-05:00  INFO 20756 --- [spring] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
 2026-05-08T09:33:37.984-05:00  INFO 20756 --- [spring] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-08T09:33:48.050-05:00  INFO 9080 --- [spring] [main] com.sena.spring.Application              : Starting Application using Java 21.0.10 with PID 9080 (C:\Users\danie\IdeaProjects\spring\target\classes started by Michael Motta in C:\Users\danie\IdeaProjects\spring)
+2026-05-08T09:33:48.061-05:00 DEBUG 9080 --- [spring] [main] com.sena.spring.Application              : Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-05-08T09:33:48.063-05:00  INFO 9080 --- [spring] [main] com.sena.spring.Application              : No active profile set, falling back to 1 default profile: "default"
+2026-05-08T09:33:50.484-05:00  INFO 9080 --- [spring] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-08T09:33:50.523-05:00  INFO 9080 --- [spring] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-08T09:33:50.524-05:00  INFO 9080 --- [spring] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-05-08T09:33:50.680-05:00  INFO 9080 --- [spring] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2452 ms
+2026-05-08T09:33:51.754-05:00  INFO 9080 --- [spring] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-08T09:33:51.764-05:00  INFO 9080 --- [spring] [main] com.sena.spring.Application              : Started Application in 5.19 seconds (process running for 9.92)
+2026-05-08T10:20:13.664-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-08T10:20:13.701-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-08T10:20:14.281-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 528 ms
+2026-05-08T10:20:17.719-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-2] c.s.s.controller.ProductoController      : GET /api/productos
+2026-05-08T10:20:17.720-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-2] c.sena.spring.business.ProductoBusiness  : Solicitud de listado de productos
+2026-05-08T10:20:17.721-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-2] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:20:18.668-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-2] com.sena.spring.data.ProductoCrudData    : Consulta de productos completada. Total=0
+2026-05-08T10:20:28.490-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-3] c.s.s.controller.ProductoController      : POST /api/productos
+2026-05-08T10:20:28.490-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-3] c.sena.spring.business.ProductoBusiness  : Creando producto wef
+2026-05-08T10:20:28.490-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-3] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:20:28.526-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-3] com.sena.spring.data.ProductoCrudData    : Producto creado con id=1
+2026-05-08T10:20:28.606-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-4] c.s.s.controller.ProductoController      : GET /api/productos
+2026-05-08T10:20:28.606-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-4] c.sena.spring.business.ProductoBusiness  : Solicitud de listado de productos
+2026-05-08T10:20:28.606-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-4] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:20:28.629-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-4] com.sena.spring.data.ProductoCrudData    : Consulta de productos completada. Total=1
+2026-05-08T10:25:45.719-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-7] c.s.s.controller.ProductoController      : POST /api/productos
+2026-05-08T10:25:45.719-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-7] c.sena.spring.business.ProductoBusiness  : Creando producto Producto
+2026-05-08T10:25:45.719-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-7] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:25:46.041-05:00 ERROR 9080 --- [spring] [http-nio-8080-exec-7] c.s.s.exception.GlobalExceptionHandler   : Error de base de datos en /api/productos
+
+com.sena.spring.exception.DatabaseException: No fue posible crear el producto.
+	at com.sena.spring.data.ProductoCrudData.save(ProductoCrudData.java:96) ~[classes/:na]
+	at com.sena.spring.business.ProductoBusiness.create(ProductoBusiness.java:39) ~[classes/:na]
+	at com.sena.spring.controller.ProductoController.postProducto(ProductoController.java:46) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.20.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.20.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Out of range value for column 'precio' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:96) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.sena.spring.data.ProductoCrudData.save(ProductoCrudData.java:83) ~[classes/:na]
+	... 45 common frames omitted
+
+2026-05-08T10:25:52.078-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-8] c.s.s.controller.ProductoController      : POST /api/productos
+2026-05-08T10:25:52.078-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-8] c.sena.spring.business.ProductoBusiness  : Creando producto Producto
+2026-05-08T10:25:52.078-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-8] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:25:52.091-05:00 ERROR 9080 --- [spring] [http-nio-8080-exec-8] c.s.s.exception.GlobalExceptionHandler   : Error de base de datos en /api/productos
+
+com.sena.spring.exception.DatabaseException: No fue posible crear el producto.
+	at com.sena.spring.data.ProductoCrudData.save(ProductoCrudData.java:96) ~[classes/:na]
+	at com.sena.spring.business.ProductoBusiness.create(ProductoBusiness.java:39) ~[classes/:na]
+	at com.sena.spring.controller.ProductoController.postProducto(ProductoController.java:46) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.20.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.6.jar:7.0.6]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.20.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53) ~[tomcat-embed-websocket-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.6.jar:7.0.6]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57) ~[tomcat-embed-core-11.0.20.jar:11.0.20]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: com.mysql.cj.jdbc.exceptions.MysqlDataTruncation: Data truncation: Out of range value for column 'precio' at row 1
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:96) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1166) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1101) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1448) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:1084) ~[mysql-connector-j-9.6.0.jar:9.6.0]
+	at com.sena.spring.data.ProductoCrudData.save(ProductoCrudData.java:83) ~[classes/:na]
+	... 45 common frames omitted
+
+2026-05-08T10:25:58.782-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-9] c.s.s.controller.ProductoController      : POST /api/productos
+2026-05-08T10:25:58.783-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-9] c.sena.spring.business.ProductoBusiness  : Creando producto wef
+2026-05-08T10:25:58.783-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-9] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:25:58.797-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-9] com.sena.spring.data.ProductoCrudData    : Producto creado con id=2
+2026-05-08T10:25:58.823-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-10] c.s.s.controller.ProductoController      : GET /api/productos
+2026-05-08T10:25:58.823-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-10] c.sena.spring.business.ProductoBusiness  : Solicitud de listado de productos
+2026-05-08T10:25:58.823-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-10] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:25:58.832-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-10] com.sena.spring.data.ProductoCrudData    : Consulta de productos completada. Total=2
+2026-05-08T10:26:16.915-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-1] c.s.s.controller.ProductoController      : POST /api/productos
+2026-05-08T10:26:16.915-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-1] c.sena.spring.business.ProductoBusiness  : Creando producto hello
+2026-05-08T10:26:16.917-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-1] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:26:16.940-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-1] com.sena.spring.data.ProductoCrudData    : Producto creado con id=3
+2026-05-08T10:26:16.968-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-2] c.s.s.controller.ProductoController      : GET /api/productos
+2026-05-08T10:26:16.968-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-2] c.sena.spring.business.ProductoBusiness  : Solicitud de listado de productos
+2026-05-08T10:26:16.969-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-2] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:26:17.000-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-2] com.sena.spring.data.ProductoCrudData    : Consulta de productos completada. Total=3
+2026-05-08T10:26:38.082-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-3] c.s.s.controller.ProductoController      : POST /api/productos
+2026-05-08T10:26:38.082-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-3] c.sena.spring.business.ProductoBusiness  : Creando producto Producto
+2026-05-08T10:26:38.082-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-3] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:26:38.102-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-3] com.sena.spring.data.ProductoCrudData    : Producto creado con id=4
+2026-05-08T10:26:38.111-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-4] c.s.s.controller.ProductoController      : GET /api/productos
+2026-05-08T10:26:38.111-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-4] c.sena.spring.business.ProductoBusiness  : Solicitud de listado de productos
+2026-05-08T10:26:38.117-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-4] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:26:38.125-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-4] com.sena.spring.data.ProductoCrudData    : Consulta de productos completada. Total=4
+2026-05-08T10:38:00.837-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-7] c.s.s.controller.ProductoController      : GET /api/productos
+2026-05-08T10:38:00.838-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-7] c.sena.spring.business.ProductoBusiness  : Solicitud de listado de productos
+2026-05-08T10:38:00.838-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-7] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:38:00.853-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-7] com.sena.spring.data.ProductoCrudData    : Consulta de productos completada. Total=4
+2026-05-08T10:38:30.638-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-8] c.s.s.controller.ProductoController      : POST /api/productos
+2026-05-08T10:38:30.644-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-8] c.sena.spring.business.ProductoBusiness  : Creando producto Michael Motta
+2026-05-08T10:38:30.644-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-8] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:38:30.662-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-8] com.sena.spring.data.ProductoCrudData    : Producto creado con id=5
+2026-05-08T10:38:30.683-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-9] c.s.s.controller.ProductoController      : GET /api/productos
+2026-05-08T10:38:30.683-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-9] c.sena.spring.business.ProductoBusiness  : Solicitud de listado de productos
+2026-05-08T10:38:30.683-05:00 DEBUG 9080 --- [spring] [http-nio-8080-exec-9] com.sena.spring.data.ConexionData        : Abriendo conexion JDBC contra jdbc:mysql://localhost:3306/springdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+2026-05-08T10:38:30.696-05:00  INFO 9080 --- [spring] [http-nio-8080-exec-9] com.sena.spring.data.ProductoCrudData    : Consulta de productos completada. Total=5
